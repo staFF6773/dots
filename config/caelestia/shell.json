@@ -1,0 +1,116 @@
+{
+    "appearance": {
+        "anim": {
+            "durations": {
+                "scale": 0.6
+            }
+        },
+        "deformScale": 0,
+        "font": {
+            "body": {
+                "family": "Terminus (TTF)"
+            },
+            "clock": "Terminus (TTF)",
+            "headline": {
+                "family": "Terminus (TTF)"
+            },
+            "label": {
+                "family": "Terminus (TTF)"
+            },
+            "mono": {
+                "family": "Terminus (TTF)"
+            },
+            "scale": 1,
+            "title": {
+                "family": "Terminus (TTF)"
+            },
+            "workspaces": "Terminus (TTF)"
+        },
+        "padding": {
+            "scale": 0.85
+        },
+        "rounding": {
+            "scale": 0
+        },
+        "spacing": {
+            "scale": 0.9
+        },
+        "transparency": {
+            "enabled": true
+        }
+    },
+    "bar": {
+        "clock": {
+            "background": false,
+            "showDate": true,
+            "showIcon": false,
+            "showSeconds": false
+        },
+        "workspaces": {
+            "activeIndicator": true,
+            "activeLabel": "",
+            "activeTrail": false,
+            "capitalisation": "Preserve",
+            "displayType": "Text",
+            "label": "",
+            "maxWindowIcons": 0,
+            "occupiedLabel": "",
+            "showWindows": false,
+            "shown": 5
+        }
+    },
+    "border": {
+        "rounding": 0,
+        "smoothing": 0,
+        "thickness": 2
+    },
+    "general": {
+        "apps": {
+            "explorer": [
+                "dolphin"
+            ],
+            "terminal": [
+                "kitty"
+            ]
+        },
+        "idle": {
+            "timeouts": [
+            ]
+        }
+    },
+    "services": {
+        "clockFormat": "TwentyFourHour"
+    },
+    "utilities": {
+        "quickToggles": [
+            {
+                "enabled": true,
+                "id": "wifi"
+            },
+            {
+                "enabled": true,
+                "id": "bluetooth"
+            },
+            {
+                "enabled": true,
+                "id": "mic"
+            },
+            {
+                "enabled": true,
+                "id": "settings"
+            },
+            {
+                "enabled": true,
+                "id": "gameMode"
+            },
+            {
+                "enabled": true,
+                "id": "dnd"
+            },
+            {
+                "enabled": false,
+                "id": "vpn"
+            }
+        ]
+    }
+}

@@ -1,0 +1,5 @@
+{
+    "theme": {
+        "postHook": "/run/current-system/sw/bin/node /home/notstaff/.config/caelestia/vscodium-theme.mjs; /run/current-system/sw/bin/hyprctl reload"
+    }
+}

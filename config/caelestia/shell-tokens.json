@@ -1,0 +1,13 @@
+{
+    "appearance": {
+        "rounding": {
+            "full": 0
+        },
+        "curves": {
+            "emphasized": [0.25, 0.1, 0.25, 1, 1, 1],
+            "expressiveFastSpatial": [0.25, 0.1, 0.25, 1, 1, 1],
+            "expressiveDefaultSpatial": [0.25, 0.1, 0.25, 1, 1, 1],
+            "expressiveSlowSpatial": [0.25, 0.1, 0.25, 1, 1, 1]
+        }
+    }
+}

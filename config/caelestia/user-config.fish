@@ -1,0 +1,1 @@
+# Config de fish personal, se carga al final de config.fish de caelestia.
