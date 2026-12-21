@@ -17,6 +17,20 @@ SYSTEM
   Files ........ Dolphin
 
 
+SCREENSHOTS
+-----------
+
+![screenshot 1](img/pw1.png)
+
+![screenshot 2](img/pw2.png)
+
+![screenshot 3](img/pw3.png)
+
+![screenshot 4](img/pw4.png)
+
+![screenshot 5](img/pw5.png)
+
+
 FILES
 -----
 
