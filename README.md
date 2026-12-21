@@ -20,15 +20,15 @@ SYSTEM
 SCREENSHOTS
 -----------
 
-![screenshot 1](img/pw1.png)
+<img src="img/pw1.png" alt="Screenshot 1" width="900">
 
-![screenshot 2](img/pw2.png)
+<img src="img/pw2.png" alt="Screenshot 2" width="900">
 
-![screenshot 3](img/pw3.png)
+<img src="img/pw3.png" alt="Screenshot 3" width="900">
 
-![screenshot 4](img/pw4.png)
+<img src="img/pw4.png" alt="Screenshot 4" width="900">
 
-![screenshot 5](img/pw5.png)
+<img src="img/pw5.png" alt="Screenshot 5" width="900">
 
 
 FILES
